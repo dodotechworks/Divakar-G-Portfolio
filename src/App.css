@@ -1,0 +1,239 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import "tailwindcss";
+
+* {
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background-color: rgb(2, 18, 48);
+}
+
+.App {
+  display: flex;
+  margin-top: 10%;
+  margin-left: 5%;
+  margin-right: 5%;
+  gap: 10px;
+}
+
+.Sidebar {
+  position: fixed; /* makes it stay in place */
+  top: 5;          /* start from top */
+  left: 10;         /* align to left */
+  height: 100vh;   /* full viewport height *//* keep your width */
+}
+
+
+.RightContent {
+  margin-left: 600px;
+  margin-top: 50px;
+}
+
+.Name {
+  font-size: 50px;
+  font-weight: bold;
+  color: aliceblue;
+}
+
+.Domain{
+  font-size: 20px;
+  font-weight: 400;
+  color: aliceblue;
+}
+
+.Tag {
+  font-size: 18px;
+  font-weight: 200;
+  color: aliceblue;
+}
+
+.Nav {
+  margin-top: 10%;
+  display: flex;
+}
+
+.Navbar {
+  color: aliceblue;
+}
+
+.NavLink {
+  list-style: none;
+  padding: 0;
+}
+
+.NavLink li {
+  display: flex;
+  align-items: center; /* vertically center icon + text */
+  gap: 10px; /* spacing between icon and text */
+  margin-bottom: 10px;
+}
+
+.NavLink li a {
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.NavLink li a:hover {
+  color: #38bdf8; /* example: Tailwind's sky-400 */
+}
+
+.NavLink li.active a,
+.NavLink li.active {
+  color: #38bdf8; /* same as your hover color */
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+/* Optional: add underline animation */
+.NavLink li.active a::after {
+  content: '';
+  display: block;
+  height: 2px;
+  width: 100%;
+  background: #38bdf8;
+  margin-top: 4px;
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+
+
+.Links {
+  color: aliceblue;
+  margin-top: 20%;
+}
+
+.Link {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  cursor: pointer;
+}
+
+.Link li:hover{
+  color: #38bdf8;
+}
+
+.About {
+  color:aliceblue;
+}
+
+.AboutContainer {
+  display: flex;
+  margin-bottom: 0;
+  gap: 30px;
+}
+
+.AboutContainer p {
+  text-align: left;
+  word-spacing: auto;
+  line-height: 2;
+  font-weight:200;
+}
+
+.Divakar {
+  width: 300px;
+  height: 300px;
+  opacity: 80%;
+}
+
+.Divakar:hover {
+  opacity: 100%;
+}
+
+.Experience {
+  color: aliceblue;
+  margin-top: 10%;
+}
+
+.Card1 {
+  margin-bottom: 50px;
+  border-width: 2px;
+  border-style:solid;
+  padding: 20px;
+}
+
+.Card1heading {
+  display: flex;
+  justify-content:space-between ;
+}
+
+.Card1heading h4 {
+  font-weight: 400;
+  opacity: 70%;
+}
+
+.Card1 h6 {
+  display: flex;
+  justify-content: end;
+}
+
+.Card1about p {
+  margin-top: 20px;
+  font-weight: 200;
+}
+
+.Carddomain {
+  opacity: 70%;
+  font-weight: 200;
+}
+
+.Projects {
+  color: aliceblue;
+  margin-bottom: 20px;
+}
+
+.ProjectCard {
+  justify-items: center;
+  text-align: center;
+  padding: 5%;
+  color: white;
+}
+
+.ProjectCard h6 {
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 10px;
+  background-color: none;
+}
+
+.ProjectCard p {
+  font-weight: 200;
+}
+
+.Bugplay {
+  margin-top: 15px;
+}
+
+.Contact {
+  color: aliceblue;
+}
+
+@media (max-width: 1450px) {
+  .AboutContainer {
+    display: block; /* stack items vertically */
+    gap: 20px; /* optional: reduce gap */
+    justify-items: center;
+  }
+  .Divakar {
+    margin-top: 30px;
+  }
+}
+
+@media (max-width: 1100px) {
+  .App {
+    display: block;
+    justify-items: center;
+  }
+
+  .Sidebar {
+    position: relative;
+    top: 50px;
+    height: 80vh;
+  }
+
+  .RightContent {
+    margin-left: 0;
+    margin-right: 0;
+  }
+}
